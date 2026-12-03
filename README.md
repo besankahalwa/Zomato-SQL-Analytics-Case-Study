@@ -81,8 +81,30 @@ The analysis uses SQL concepts and techniques including:
 - Business metric calculations
 
 ## Key Findings & Insights
-
-To be populated with validated results from the analysis, highlighting significant revenue contributors, customer segments, restaurant performance patterns, and cancellation trends.
+The analysis of Zomato's order data revealed the following insights across four key dimensions of business performance.
+### 1. Revenue Analysis
+- **Revenue Performance:** Delivered orders generated approximately ₹2.58 crore in net revenue after accounting for discounts.
+- **Monthly Revenue Trend:** December 2025 recorded the highest monthly revenue, at approximately ₹10 lakh.
+- **Geographical Contribution:** Noida emerged as the leading revenue-contributing customer city, generating approximately ₹34.59 lakh.
+- **Payment Mode Performance:** Wallet emerged as the highest revenue-generating payment mode, contributing approximately ₹1.29 crore.
+- **Average Order Value:** The average net revenue per delivered order stood at approximately ₹864.
+### 2. Customer Analysis
+- **High-Value Customer Contribution:** The top 10% of active customers accounted for approximately 18.60% of total delivered revenue.
+- **Repeat Customer Behaviour:** Approximately 98.48% of active customers placed at least two delivered orders.
+- **Acquisition Channel Performance:** WhatsApp Campaigns generated the highest revenue among acquisition channels, contributing approximately ₹51.94 lakh.
+### 3. Restaurant Performance
+- **Revenue Leadership:** KFC (Restaurant ID: R0159) recorded the highest delivered revenue, generating approximately ₹1.59 lakh.
+- **Order Volume:** KFC also recorded the highest number of delivered orders among the restaurants analysed.
+- **Cuisine Preferences:** North Indian cuisine led in delivered order volume with 5,869 orders, followed by Pizza (5,706) and Fast Food (5,378).
+### 4. Cancellation & Refund Analysis
+- **Order Status Distribution:** Delivered orders accounted for 59.67% of total orders, while cancelled and refunded orders represented 20.19% and 20.14%, respectively.
+- **Cancellation Exposure:** Cancelled orders represented approximately ₹86.92 lakh in order value, indicating a substantial potential revenue opportunity associated with improving order fulfilment.
+- **Restaurant-Level Cancellation Performance:** Haldiram's (Restaurant ID: R0194) recorded the highest cancellation rate at approximately 27.35%, based on 245 orders.
+### Overall Business Insights
+- A relatively small segment of high-value customers contributes a meaningful share of overall revenue, highlighting the importance of customer value analysis.
+- Wallet transactions and WhatsApp Campaigns are significant revenue contributors.
+- North Indian cuisine leads customer demand by delivered order volume.
+- The proportion of cancelled and refunded orders indicates opportunities to investigate and improve order fulfilment processes.
 
 ## Business Recommendations
 
